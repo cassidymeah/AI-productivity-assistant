@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- AI calls live in `src/lib/ai.functions.ts` (server functions) and go through `runJson` in `src/lib/ai.server.ts`, which streams a strict JSON-schema response to its end. Why: one place for the model, error wording and structured output.
+- Input shapes and result types shared by pages and server code live in `src/lib/ai-schemas.ts`. Why: client-safe, no server imports.
+- Recent activity and statistics are in-memory React context (`src/lib/activity.tsx`), not stored. Why: the app has no accounts.
+- Every page renders inside `AppShell` from `__root.tsx`; pages use `PageHeader`, `Panel`, `EmptyState` and `GeneratingState` from `src/components/app-shell.tsx`. Why: consistent look.
