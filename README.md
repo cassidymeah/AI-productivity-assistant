@@ -1,72 +1,143 @@
 # AI Workplace Productivity Assistant
 
-Build a modern, responsive SaaS web application called **AI Workplace Productivity Assistant**.
+## 1. Project Overview
 
-**Design:** Create a clean, elegant dashboard with a soft pastel pink, white and light blush colour palette. Use subtle gradients, rounded cards, soft shadows, modern typography and minimal icons. The aesthetic should feel professional, feminine and premium. Include a responsive sidebar navigation and a mobile-friendly layout.
+The **AI Workplace Productivity Assistant** is an AI-powered web application designed to improve workplace efficiency by automating common professional tasks.
 
-**Dashboard:**
+The application integrates three primary productivity tools: an AI Task Planner, an AI Research Assistant, and a Smart Email Generator. These tools aim to reduce time spent on repetitive administrative activities, improve task organisation, support research activities, and streamline professional communication.
 
-- Welcome message and productivity overview.
+The platform features a modern, responsive dashboard with an intuitive navigation system and a clean, professional user interface.
 
-- Quick-access cards for the three AI tools.
+## 2. Features Implemented
 
-- Today's date and productivity statistics.
+### 2.1 AI Task Planner
+- Generate daily and weekly schedules.
+- Organise and prioritise tasks based on urgency and importance.
+- Manage task deadlines and estimated durations.
+- Generate structured productivity plans.
+- Edit and customise AI-generated schedules.
 
-- Recent AI activity.
+### 2.2 AI Research Assistant
+- Generate summaries of research topics and articles.
+- Accept pasted text and website URLs.
+- Identify key findings and relevant insights.
+- Generate recommendations based on research content.
+- Edit and copy AI-generated summaries.
 
-**1. AI Task Planner**
+### 2.3 Smart Email Generator
+- Generate professional emails using AI.
+- Support multiple communication tones:
+  - Formal
+  - Friendly
+  - Persuasive
+- Customise email content according to user requirements.
+- Edit, regenerate and copy generated emails.
 
-- Allow users to enter tasks, deadlines, priorities and estimated durations.
+### 2.4 Dashboard and User Interface
+- Modern dashboard interface.
+- Sidebar navigation.
+- Responsive desktop and mobile layouts.
+- Pastel pink, white and light-coloured design scheme.
+- Editable AI-generated outputs.
+- Responsible AI disclaimer.
 
-- Generate realistic daily or weekly schedules using AI.
+## 3. Technologies and Tools Used
 
-- Automatically prioritise tasks based on urgency and importance.
+| Technology / Tool | Purpose |
+|---|---|
+| React | Frontend application development |
+| TypeScript | Type-safe development |
+| Tailwind CSS | Styling and responsive design |
+| Vite | Development server and build tool |
+| Lucide Icons | User interface icons |
+| AI API / Integration | AI-generated responses |
+| Lovable | AI-assisted application development |
+| GitHub | Version control and project hosting |
 
-- Display schedules in an organised, editable format.
+*Note: The technologies listed should be verified against the actual project configuration.*
 
-- Allow users to regenerate or adjust schedules.
+## 4. Setup Instructions
 
-**2. AI Research Assistant**
+### Prerequisites
 
-- Accept research topics, pasted articles or website URLs.
+Ensure the following are installed:
+- Node.js (LTS version recommended)
+- npm
+- Git
 
-- Generate detailed, intelligent AI summaries.
+### Step 1: Clone the repository
 
-- Identify key findings, important insights and recommendations.
+```bash
+git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+```
 
-- Organise results into clear headings and bullet points.
+### Step 2: Navigate to the project directory
 
-- Include editable outputs and a copy button.
+```bash
+cd YOUR-REPOSITORY
+```
 
-**3. Smart Email Generator**
+### Step 3: Install dependencies
 
-- Accept recipient, subject, purpose and key information.
+```bash
+npm install
+```
 
-- Generate complete, professional emails using AI.
+### Step 4: Configure AI integration
 
-- Include three tones: Formal, Friendly and Persuasive.
+Configure the required AI provider and credentials using the supported secure integration method.
 
-- Allow users to edit, regenerate and copy generated emails.
+Private API keys must not be exposed in frontend source code or committed to the GitHub repository.
 
-**AI FUNCTIONALITY IS ESSENTIAL:** All three tools must produce dynamic, context-aware AI-generated responses based on user input
+### Step 5: Run the application
 
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/3f0136ea-f067-4f3a-ae6f-83cecd824cbc).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+```bash
 npm run dev
 ```
+
+Open the local development URL provided in the terminal to access the application.
+
+## 5. Project Structure
+
+```text
+AI-Workplace-Productivity-Assistant/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── assets/
+│   ├── hooks/
+│   ├── lib/
+│   └── App.tsx
+│
+├── index.html
+├── package.json
+├── tailwind.config.ts
+├── tsconfig.json
+└── README.md
+```
+
+*The project structure may vary depending on the generated application.*
+
+## 6. Responsible AI Disclaimer
+
+The application uses artificial intelligence to generate productivity schedules, research summaries and professional correspondence.
+
+AI-generated content may contain inaccurate or incomplete information. Users are encouraged to review and verify all generated outputs before relying on them or using them in professional settings.
+
+## 7. Team Members
+
+| Name | Role |
+|---|---|
+| CASSIDY JACOBS | Project Developer |
+
+## 8. Project Objective
+
+The primary objective of this project is to demonstrate the practical application of artificial intelligence in workplace productivity.
+
+By integrating task management, research assistance and email generation into a single platform, the application aims to simplify professional workflows, reduce repetitive administrative tasks and improve overall efficiency.
+
+## 9. License
+
+This project was developed for educational and demonstration purposes. A formal open-source licence may be added if the project is made available for public distribution.
